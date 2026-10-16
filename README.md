@@ -23,7 +23,7 @@ Searchable select component for **Vue 3** with **Tailwind CSS**.
 ## Install
 
 ```bash
-yarn add selectix
+pnpm add selectix
 ```
 
 **Peer dependencies:** Vue 3 and Tailwind CSS 4 (or 3). Your project must use Tailwind so the component's styles are applied.
@@ -119,11 +119,11 @@ https://ozzyczech.github.io/selectix/
 ## Development
 
 ```bash
-yarn install
-yarn dev          # demo app at http://localhost:5173
-yarn build        # build library to dist/
-yarn build:demo   # build demo app to demo/
-yarn preview      # serve built demo (run build:demo first)
+pnpm install
+pnpm dev          # demo app at http://localhost:5173
+pnpm build        # build library to dist/
+pnpm build:demo   # build demo app to demo/
+pnpm preview      # serve built demo (run build:demo first)
 ```
 
 ## License

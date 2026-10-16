@@ -3,6 +3,7 @@
   "version": "2.0.1",
   "description": "Searchable select component for Vue 3 with Tailwind CSS",
   "type": "module",
+  "packageManager": "pnpm@12.11.2",
   "main": "./dist/selectix.umd.cjs",
   "module": "./dist/selectix.js",
   "exports": {

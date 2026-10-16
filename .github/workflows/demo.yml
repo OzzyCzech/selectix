@@ -21,17 +21,18 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v6
 
+      - uses: pnpm/action-setup@v5
       - name: Setup Node
         uses: actions/setup-node@v6
         with:
           node-version: "24"
-          cache: "yarn"
+          cache: "pnpm"
 
       - name: Install dependencies
-        run: yarn install
+        run: pnpm install --frozen-lockfile
 
       - name: Build demo
-        run: yarn run build:demo
+        run: pnpm run build:demo
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v4
