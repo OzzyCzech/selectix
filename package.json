@@ -3,7 +3,6 @@
   "version": "2.0.1",
   "description": "Searchable select component for Vue 3 with Tailwind CSS",
   "type": "module",
-  "packageManager": "pnpm@12.11.2",
   "main": "./dist/selectix.umd.cjs",
   "module": "./dist/selectix.js",
   "exports": {
@@ -43,10 +42,10 @@
     "url": "https://github.com/OzzyCzech/selectix"
   },
   "devDependencies": {
-    "@tailwindcss/vite": "^4.3.3",
-    "@vitejs/plugin-vue": "^6.0.10",
-    "tailwindcss": "^4.3.3",
-    "vite": "^8.3.4",
-    "vue": "^3.5.44"
+    "@tailwindcss/vite": "^4.3.5",
+    "@vitejs/plugin-vue": "^6.1.1",
+    "tailwindcss": "^4.3.5",
+    "vite": "^8.4.4",
+    "vue": "^3.5.47"
   }
 }
